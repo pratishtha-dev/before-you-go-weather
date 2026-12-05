@@ -18,17 +18,23 @@
   </head>
   <body>
     <input type="checkbox" id="theme-toggle" class="theme-checkbox" />
-
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox" />
     <div class="app-shell">
       <aside class="sidebar">
         <a href="index.html" class="brand"
           ><span class="brand-icon">☀</span> Before You Go</a
         >
+        <label for="sidebar-toggle" class="sidebar-toggle-button">
+          <i class="bi bi-chevron-left"></i>
+          <span class="visually-hidden">Toggle sidebar</span>
+        </label>
         <p class="nav-heading">MENU</p>
         <nav class="side-nav">
           <a href="index.html" class="nav-link">⌂ <span>Home</span></a>
           <a href="forecast.html" class="nav-link">▦ <span>Forecast</span></a>
-          <a href="other-details.html" class="nav-link active">◈ <span>Other Details</span></a>
+          <a href="other-details.html" class="nav-link active"
+            >◈ <span>Other Details</span></a
+          >
           <a href="about.html" class="nav-link">ⓘ <span>About</span></a>
           <a href="contact.html" class="nav-link">✉ <span>Contact</span></a>
         </nav>
@@ -203,6 +209,45 @@
         </section>
         <footer class="footer">
           <p>© 2026 Before You Go. Sample environmental readings.</p>
+
+          <!-- BEFORE YOU GO - FOOTER BRAND BANNER -->
+
+          <div class="footer-brand-banner">
+            <!-- Decorative mountain and travel path -->
+            <svg
+              class="footer-landscape"
+              viewBox="0 0 1200 230"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path
+                class="mountain-shape"
+                d="M0 190 L100 95 L145 135 L210 65 L285 170
+                 L350 125 L430 190 Z"
+              />
+
+              <path
+                class="travel-path"
+                d="M180 190 Q450 75 700 155 T1050 85"
+                fill="none"
+              />
+            </svg>
+
+            <!-- Brand name -->
+            <div class="footer-brand-title">
+              <span class="brand-solid">BEFORE</span>
+              <span class="brand-outline">YOU GO</span>
+            </div>
+
+            <!-- Tagline -->
+            <div class="footer-brand-tagline">
+              <span></span>
+              <p>EXPLORE <b>•</b> PLAN <b>•</b> TRAVEL</p>
+              <span></span>
+            </div>
+
+            <i class="bi bi-airplane-fill footer-plane" aria-hidden="true"></i>
+          </div>
         </footer>
       </main>
     </div>
