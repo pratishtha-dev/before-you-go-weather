@@ -13,16 +13,20 @@
 <body>
 
 <input type="checkbox" id="theme-toggle" class="theme-checkbox">
-
+<input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox" />
 <div class="app-shell">
 
     <aside class="sidebar">
         <a href="index.html" class="brand"><span class="brand-icon">☀</span> Before You Go</a>
+        <label for="sidebar-toggle" class="sidebar-toggle-button">
+            <i class="bi bi-chevron-left"></i>
+            <span class="visually-hidden">Toggle sidebar</span>
+        </label>
         <p class="nav-heading">MENU</p>
 
         <nav class="side-nav">
             <a href="hyderabad.html" class="nav-link">⌂ <span>Home</span></a>
-            <a href="hyderabad-forecast.html" class="nav-link">▦ <span>Forecast</span></a>
+            <a href="hyderabad-forecast.html" class="nav-link active">▦ <span>Forecast</span></a>
             <a href="hyderabad-details.html" class="nav-link">◈ <span>Other Details</span></a>
             <a href="about.html" class="nav-link">ⓘ <span>About</span></a>
             <a href="contact.html" class="nav-link">✉ <span>Contact</span></a>
@@ -74,7 +78,7 @@
 
             <div class="hero-weather-icon">☀️</div>
 
-        </section>
+        </section><br>
             <div>
                 <p class="eyebrow">WEATHER PREDICTIONS</p>
                 <h1>Weather forecast</h1>
