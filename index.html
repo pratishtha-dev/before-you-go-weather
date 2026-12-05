@@ -19,7 +19,7 @@
 
   <body>
     <input type="checkbox" id="theme-toggle" class="theme-checkbox" />
-
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox" />
     <div class="app-shell">
       <aside class="sidebar">
         <a href="index.html" class="brand">
@@ -28,6 +28,10 @@
           </div>
           <span>Before You Go</span>
         </a>
+        <label for="sidebar-toggle" class="sidebar-toggle-button">
+          <i class="bi bi-chevron-left"></i>
+          <span class="visually-hidden">Toggle sidebar</span>
+        </label>
 
         <p class="nav-heading">MENU</p>
 
@@ -375,111 +379,122 @@
         </section>
 
         <!-- TRAVEL READY CHECKLIST -->
+
         <section class="section-block travel-checklist-section">
           <div class="section-heading">
             <div>
               <p class="eyebrow">BEFORE YOU LEAVE</p>
               <h2>Are you ready to go?</h2>
               <p class="muted">
-                A quick checklist to help you prepare for the day.
+                Everything you need for a comfortable and prepared journey.
               </p>
             </div>
           </div>
 
           <form class="travel-checklist-card">
-            <div class="row g-3">
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Check today's forecast</span>
-                </label>
+            <div class="row g-4">
+              <!-- WEATHER ESSENTIALS -->
+              <div class="col-12 col-md-6">
+                <div class="checklist-group">
+                  <h3><i class="bi bi-cloud-sun"></i> Weather Essentials</h3>
+
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Check today's forecast</span>
+                  </label>
+
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Carry an umbrella</span>
+                  </label>
+
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Pack sunglasses</span>
+                  </label>
+                </div>
               </div>
 
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Carry an umbrella</span>
-                </label>
+              <!-- TRAVEL ESSENTIALS -->
+              <div class="col-12 col-md-6">
+                <div class="checklist-group">
+                  <h3><i class="bi bi-backpack"></i> Travel Essentials</h3>
+
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Keep your ID card</span>
+                  </label>
+
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Charge your phone</span>
+                  </label>
+
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Carry your essentials</span>
+                  </label>
+                </div>
               </div>
 
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Carry a water bottle</span>
-                </label>
+              <!-- HEALTH AND SAFETY -->
+              <div class="col-12 col-md-6">
+                <div class="checklist-group">
+                  <h3><i class="bi bi-heart-pulse"></i> Health & Safety</h3>
+
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Carry a water bottle</span>
+                  </label>
+
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Check air quality (AQI)</span>
+                  </label>
+
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Carry a face mask if needed</span>
+                  </label>
+                </div>
               </div>
 
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Pack sunglasses</span>
-                </label>
-              </div>
+              <!-- FINAL PREPARATIONS -->
+              <div class="col-12 col-md-6">
+                <div class="checklist-group">
+                  <h3>
+                    <i class="bi bi-clipboard-check"></i> Final Preparations
+                  </h3>
 
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Keep your ID card</span>
-                </label>
-              </div>
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Wear suitable clothing</span>
+                  </label>
 
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Charge your phone</span>
-                </label>
-              </div>
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Check local weather alerts</span>
+                  </label>
 
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Carry your essentials</span>
-                </label>
-              </div>
-
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Wear suitable clothing</span>
-                </label>
-              </div>
-
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Check air quality (AQI)</span>
-                </label>
-              </div>
-
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Carry a face mask if needed</span>
-                </label>
-              </div>
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Check local weather alerts</span>
-                </label>
-              </div>
-
-              <div class="col-6 col-md-4">
-                <label class="checklist-item">
-                  <input type="checkbox" />
-                  <span>Keep emergency contacts handy</span>
-                </label>
+                  <label class="checklist-item">
+                    <input type="checkbox" />
+                    <span>Keep emergency contacts handy</span>
+                  </label>
+                </div>
               </div>
             </div>
 
             <div class="checklist-actions">
               <button type="reset" class="btn btn-outline-secondary">
-                <i class="bi bi-arrow-counterclockwise"></i> Reset Checklist
+                <i class="bi bi-arrow-counterclockwise"></i>
+                Reset Checklist
               </button>
 
               <input type="checkbox" id="ready-toggle" class="ready-checkbox" />
+
               <label for="ready-toggle" class="btn btn-primary">
-                <i class="bi bi-check-circle"></i> I'm Ready to Go
+                <i class="bi bi-check-circle"></i>
+                I'm Ready to Go
               </label>
 
               <p class="ready-message">
@@ -490,6 +505,7 @@
           </form>
         </section>
 
+        <!-- EXPLORE INDIA -->
         <section class="section-block">
           <div class="section-heading">
             <div>
@@ -500,13 +516,14 @@
           </div>
 
           <div class="row g-3">
-            <div class="col-6 col-md-4 col-xl-3">
+            <!-- NEW DELHI -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
               <a href="index.html" class="city-card city-explorer-link">
                 <p>📍 New Delhi</p>
                 <div class="city-weather">
-                  <span class="weather-icon sunny">
-                    <i class="bi bi-sun-fill"></i>
-                  </span>
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-sun-fill"></i
+                  ></span>
                   <strong>24°C</strong>
                 </div>
                 <div class="city-temperatures">
@@ -517,11 +534,12 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- MUMBAI -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="mumbai.html" class="city-card city-explorer-link">
                 <p>📍 Mumbai</p>
                 <div class="city-weather">
-                  <span class="weather-icon sunny"
+                  <span class="weather-icon partly-cloudy"
                     ><i class="bi bi-cloud-sun-fill"></i
                   ></span>
                   <strong>30°C</strong>
@@ -534,8 +552,9 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- HYDERABAD -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="hyderabad.html" class="city-card city-explorer-link">
                 <p>📍 Hyderabad</p>
                 <div class="city-weather">
                   <span class="weather-icon sunny"
@@ -551,11 +570,12 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- LUCKNOW -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="lucknow.html" class="city-card city-explorer-link">
                 <p>📍 Lucknow</p>
                 <div class="city-weather">
-                  <span class="weather-icon sunny"
+                  <span class="weather-icon hazy"
                     ><i class="bi bi-cloud-haze-fill"></i
                   ></span>
                   <strong>21°C</strong>
@@ -568,8 +588,9 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- AHMEDABAD -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="ahmedabad.html" class="city-card city-explorer-link">
                 <p>📍 Ahmedabad</p>
                 <div class="city-weather">
                   <span class="weather-icon sunny"
@@ -585,11 +606,12 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- BENGALURU -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="bengaluru.html" class="city-card city-explorer-link">
                 <p>📍 Bengaluru</p>
                 <div class="city-weather">
-                  <span class="weather-icon sunny"
+                  <span class="weather-icon partly-cloudy"
                     ><i class="bi bi-cloud-sun-fill"></i
                   ></span>
                   <strong>26°C</strong>
@@ -602,11 +624,12 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- KOLKATA -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="kolkata.html" class="city-card city-explorer-link">
                 <p>📍 Kolkata</p>
                 <div class="city-weather">
-                  <span class="weather-icon sunny"
+                  <span class="weather-icon cloudy"
                     ><i class="bi bi-cloud-fill"></i
                   ></span>
                   <strong>27°C</strong>
@@ -619,8 +642,9 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- INDORE -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="indore.html" class="city-card city-explorer-link">
                 <p>📍 Indore</p>
                 <div class="city-weather">
                   <span class="weather-icon sunny"
@@ -636,11 +660,12 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- CHANDIGARH -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="chandigarh.html" class="city-card city-explorer-link">
                 <p>📍 Chandigarh</p>
                 <div class="city-weather">
-                  <span class="weather-icon sunny"
+                  <span class="weather-icon partly-cloudy"
                     ><i class="bi bi-cloud-sun-fill"></i
                   ></span>
                   <strong>23°C</strong>
@@ -653,8 +678,9 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- CHENNAI -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="chennai.html" class="city-card city-explorer-link">
                 <p>📍 Chennai</p>
                 <div class="city-weather">
                   <span class="weather-icon sunny"
@@ -670,11 +696,12 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- PUNE -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="pune.html" class="city-card city-explorer-link">
                 <p>📍 Pune</p>
                 <div class="city-weather">
-                  <span class="weather-icon sunny"
+                  <span class="weather-icon partly-cloudy"
                     ><i class="bi bi-cloud-sun-fill"></i
                   ></span>
                   <strong>27°C</strong>
@@ -687,8 +714,9 @@
               </a>
             </div>
 
-            <div class="col-6 col-md-4 col-xl-3">
-              <a href="index.html" class="city-card city-explorer-link"></a>
+            <!-- JAIPUR -->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <a href="jaipur.html" class="city-card city-explorer-link">
                 <p>📍 Jaipur</p>
                 <div class="city-weather">
                   <span class="weather-icon sunny"
@@ -709,6 +737,45 @@
         <footer class="footer">
           <p>© 2026 Before You Go. Plan better, wherever you go.</p>
           <p>Weather values shown are illustrative sample data.</p>
+
+          <!-- BEFORE YOU GO - FOOTER BRAND BANNER -->
+
+          <div class="footer-brand-banner">
+            <!-- Decorative mountain and travel path -->
+            <svg
+              class="footer-landscape"
+              viewBox="0 0 1200 230"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path
+                class="mountain-shape"
+                d="M0 190 L100 95 L145 135 L210 65 L285 170
+                 L350 125 L430 190 Z"
+              />
+
+              <path
+                class="travel-path"
+                d="M180 190 Q450 75 700 155 T1050 85"
+                fill="none"
+              />
+            </svg>
+
+            <!-- Brand name -->
+            <div class="footer-brand-title">
+              <span class="brand-solid">BEFORE</span>
+              <span class="brand-outline">YOU GO</span>
+            </div>
+
+            <!-- Tagline -->
+            <div class="footer-brand-tagline">
+              <span></span>
+              <p>EXPLORE <b>•</b> PLAN <b>•</b> TRAVEL</p>
+              <span></span>
+            </div>
+
+            <i class="bi bi-airplane-fill footer-plane" aria-hidden="true"></i>
+          </div>
         </footer>
       </main>
     </div>
